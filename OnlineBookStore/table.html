@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Book Store</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="table.css">
+
+    <style>
+        nav {
+            background-color: rgb(43, 47, 48);
+            padding: 15px;
+            margin: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            display: inline-block;
+            margin: 0 10px;
+        }
+
+        nav a:hover {
+            color: yellow;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+<header style="background-color: rgb(43, 47, 48); text-align: center; color: rgb(255, 255, 255); border: 10px; padding: 5px; margin: 10px;">
+    <h1>Book Price Comparison</h1>
+    <p>Compare prices and availability of popular books</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a> |
+    <a href="categories.html">Categories</a> |
+    <a href="gallery.html">Featured Books</a> |
+    <a href="imagemap.html">Store Map</a> |
+    <a href="register.html">Register</a> |
+    <a href="deals.html">Today's Deals</a>
+</nav>
+
+<section>
+    <table>
+
+        <caption><strong>Price Comparison Table</strong></caption>
+
+        <thead>
+            <tr>
+                <th>Book Name</th>
+                <th>Author</th>
+                <th>Price (₹)</th>
+                <th>Availability</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Introduction to Algorithms</td>
+                <td>Thomas H. Cormen</td>
+                <td>899</td>
+                <td>In Stock</td>
+            </tr>
+
+            <tr>
+                <td>Clean Code</td>
+                <td>Robert C. Martin</td>
+                <td>650</td>
+                <td>In Stock</td>
+            </tr>
+
+            <tr>
+                <td>The Pragmatic Programmer</td>
+                <td>Andrew Hunt</td>
+                <td>720</td>
+                <td>Out of Stock</td>
+            </tr>
+        </tbody>
+
+
+        <tfoot>
+            <tr>
+                <td colspan="4">
+                    Prices are subject to change without prior notice
+                </td>
+            </tr>
+        </tfoot>
+
+    </table>
+</section>
+
+<footer>
+    <p>&copy; 2026 Online Book Store</p>
+</footer>
+
+</body>
+</html>

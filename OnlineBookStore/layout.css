@@ -1,0 +1,16 @@
+.content-box {
+    width: 85%;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: rgb(43, 47, 48);
+    border-radius: 12px;
+}
+
+.content-box section {
+    margin-bottom: 30px;
+}
+
+.content-box footer {
+    text-align: center;
+    margin-top: 20px;
+}

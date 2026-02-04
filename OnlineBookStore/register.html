@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Book Store</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="form.css">
+
+    <style>
+        nav {
+            background-color: rgb(43, 47, 48);
+            padding: 15px;
+            margin: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            display: inline-block;
+            margin: 0 10px;
+        }
+
+        nav a:hover {
+            color: yellow;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+<header style="background-color: rgb(43, 47, 48); text-align: center; color: rgb(255, 255, 255); padding: 5px; margin: 10px;">
+    <h1>New User Registration</h1>
+    <p>Create an account to access our services</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a> |
+    <a href="categories.html">Categories</a> |
+    <a href="gallery.html">Featured Books</a> |
+    <a href="imagemap.html">Store Map</a> |
+    <a href="register.html">Register</a> |
+    <a href="deals.html">Today's Deals</a>
+</nav>
+
+<section>
+    <form action="#" method="post">
+
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="name" placeholder="Enter your full name" required autofocus>
+            <br><br>
+
+            <label for="email">Email ID:</label><br>
+            <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+            <br><br>
+
+            <label for="password">Password:</label><br>
+            <input type="password" id="password" name="password" placeholder="Enter password" required>
+            <br><br>
+
+            <label>Gender:</label><br>
+            <input type="radio" id="male" name="gender" value="Male" required>
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female">Female</label>
+            <br><br>
+
+            <label>Interests:</label><br>
+            <input type="checkbox" id="fiction" name="interest" value="Fiction">
+            <label for="fiction">Fiction</label>
+
+            <input type="checkbox" id="nonfiction" name="interest" value="Non-Fiction">
+            <label for="nonfiction">Non-Fiction</label>
+
+            <input type="checkbox" id="academic" name="interest" value="Academic">
+            <label for="academic">Academic</label>
+            <br><br>
+
+            <label for="dob">Date of Birth:</label><br>
+            <input type="date" id="dob" name="dob" required>
+            <br><br>
+
+            <label for="photo">Upload Profile Photo:</label><br>
+            <input type="file" id="photo" name="photo">
+            <br><br>
+
+            <input type="submit" value="Register">
+            <input type="reset" value="Clear">
+
+        </fieldset>
+
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2026 Online Book Store</p>
+</footer>
+
+</body>
+</html>
