@@ -1,0 +1,16 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #245332;
+    color: white;
+}
+
+h1, h2, h3, p {
+    color: #f4f5fa;
+}
+
+footer {
+    background-color: #245332;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}

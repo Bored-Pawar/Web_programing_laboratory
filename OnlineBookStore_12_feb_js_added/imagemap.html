@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Book Store</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        nav {
+            background-color: rgb(43, 47, 48);
+            padding: 15px;
+            margin: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            display: inline-block;
+            margin: 0 10px;
+        }
+
+        nav a:hover {
+            color: yellow;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header style="background-color: rgb(43, 47, 48); text-align: center; color: rgb(255, 255, 255); border: 10px; padding: 5px; margin: 10px;">
+        <h1>Store Navigation</h1>
+        <p>Click different sections of the banner</p>
+    </header>
+
+<nav>
+    <a href="index.html">Home</a> |
+    <a href="categories.html">Categories</a> |
+    <a href="gallery.html">Featured Books</a> |
+    <a href="imagemap.html">Store Map</a> |
+    <a href="register.html">Register</a> |
+    <a href="cart.html">Cart</a>
+</nav>
+
+    <section>
+        <h2>Shop by Sections</h2>
+
+        <!-- REAL banner image with image map -->
+        <img 
+            src="images/banner.png"
+            usemap="#storemap"
+            alt="Online Book Store Banner"
+            width="600"
+            height="200"
+        >
+
+        <!-- Image Map -->
+        <map name="storemap">
+            <!-- Left section -->
+            <area shape="rect" coords="0,0,200,200"
+                  href="new.html" alt="New Arrivals">
+
+            <!-- Middle section -->
+            <area shape="rect" coords="200,0,400,200"
+                  href="best.html" alt="Best Sellers">
+
+            <!-- Right section -->
+            <area shape="rect" coords="400,0,600,200"
+                  href="table.html" alt="Offers">
+        </map>
+
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Online Book Store</p>
+    </footer>
+
+</body>
+</html>

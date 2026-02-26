@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Featured Books</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="gallery.css">
+
+    <style>
+        nav {
+            background-color: rgb(43, 47, 48);
+            padding: 15px;
+            margin: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            display: inline-block;
+            margin: 0 10px;
+        }
+
+        nav a:hover {
+            color: yellow;
+            text-decoration: underline;
+        }
+
+        .main-container {
+            display: flex;
+            padding-left: 10px;
+        }
+
+        .sidebar {
+            width: 200px;
+            background-color: rgb(43, 47, 48);
+            padding: 15px;
+            min-height: 100vh;
+        }
+
+        .sidebar h3 {
+            margin-top: 0;
+        }
+
+        .sidebar button {
+            display: block;
+            width: 100%;
+            margin: 10px 0;
+            padding: 8px;
+            cursor: pointer;
+        }
+
+        .gallery {
+            flex: 1;
+        }
+
+        .book-list-box {
+            margin: 20px;
+            padding: 15px;
+            border: 2px solid #333;
+            border-radius: 8px;
+            background-color: rgb(43, 47, 48);
+            width: calc(100% - 60px);
+        }
+
+        .book-list-box h2 {
+            margin-top: 0;
+        }
+
+        .book-list-box ul {
+            list-style-type: square;
+            padding-left: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header style="background-color: rgb(43, 47, 48); text-align: center; color: white; padding: 5px; margin: 10px;">
+    <h1>Online Book Store</h1>
+    <p>Your one-stop destination for books of all genres</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a> |
+    <a href="categories.html">Categories</a> |
+    <a href="gallery.html">Featured Books</a> |
+    <a href="imagemap.html">Store Map</a> |
+    <a href="register.html">Register</a> |
+    <a href="cart.html">Cart</a>
+</nav>
+
+<div class="main-container">
+
+    <aside class="sidebar">
+        <h3>Filter Books</h3>
+
+        <button onclick="filterBooks('all')">All Books</button>
+        <button onclick="filterBooks('english')">English Authors</button>
+        <button onclick="filterBooks('american')">American Authors</button>
+
+        <hr style="border-color: #555; margin: 15px 0;">
+
+        <h3>Search Books</h3>
+        <input id="searchInput" type="text" placeholder="e.g. JavaScript" style="width: 100%; padding: 6px; box-sizing: border-box;">
+        <button onclick="searchBook()" style="margin-top: 8px;">Search</button>
+        <p id="searchResult" style="margin-top: 10px; font-weight: bold;"></p>
+    </aside>
+
+    <section class="gallery">
+
+        <figure class="gallery-card" data-author="english">
+            <a href="books/algorithms.html">
+                <img src="images/img.jpg" alt="Introduction to Algorithms">
+            </a>
+            <figcaption>Introduction to Algorithms</figcaption>
+        </figure>
+
+        <figure class="gallery-card" data-author="american">
+            <a href="books/clean-code.html">
+                <img src="images/img.jpg" alt="Clean Code">
+            </a>
+            <figcaption>Clean Code</figcaption>
+        </figure>
+
+        <figure class="gallery-card" data-author="american">
+            <a href="books/pragmatic.html">
+                <img src="images/img.jpg" alt="The Pragmatic Programmer">
+            </a>
+            <figcaption>The Pragmatic Programmer</figcaption>
+        </figure>
+
+        <figure class="gallery-card" data-author="american">
+            <a href="books/ai.html">
+                <img src="images/img.jpg" alt="Artificial Intelligence">
+            </a>
+            <figcaption>Artificial Intelligence</figcaption>
+        </figure>
+
+    </section>
+
+</div>
+
+<div class="book-list-box">
+    <h2>Available Book Titles</h2>
+    <ul id="bookList"></ul>
+</div>
+
+<footer>
+    <p>&copy; 2026 Online Book Store. All rights reserved.</p>
+</footer>
+
+<script src="gallery_script.js"></script>
+
+</body>
+</html>

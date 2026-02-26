@@ -1,0 +1,28 @@
+.offer-box {
+    width: 60%;
+    margin: 40px auto;
+    padding: 30px;
+
+    background-color: #b0ca1d;
+    color: white;
+
+    font-size: 26px;
+    font-weight: bold;
+    text-align: center;
+
+    border-radius: 15px;
+
+    box-shadow: 0 0 20px gold;
+    text-shadow: 0 0 10px yellow;
+
+    animation: glow 1.5s infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        box-shadow: 0 0 10px gold;
+    }
+    to {
+        box-shadow: 0 0 30px gold;
+    }
+}

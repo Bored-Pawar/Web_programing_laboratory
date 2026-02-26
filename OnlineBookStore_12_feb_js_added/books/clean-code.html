@@ -1,0 +1,266 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Book Details</title>
+    <link rel="stylesheet" href="../style.css">
+
+    <style>
+        nav {
+            background-color: rgb(43, 47, 48);
+            padding: 15px;
+            margin: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            display: inline-block;
+            margin: 0 10px;
+        }
+
+        nav a:hover {
+            color: yellow;
+            text-decoration: underline;
+        }
+
+        .book-details {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 20px;
+
+            display: flex;
+            gap: 30px;
+            align-items: flex-start;
+        }
+
+        .book-details img {
+            width: 250px;
+            height: 350px;
+            border-radius: 6px;
+        }
+
+        .book-info {
+            flex: 1;
+        }
+
+        .book-info h2 {
+            margin-top: 0;
+        }
+
+        .purchase-box {
+            margin-top: 20px;
+            padding: 15px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            width: 260px;
+            background-color: #3b3a3a;
+        }
+
+        .purchase-box select,
+        .purchase-box button {
+            margin-top: 10px;
+            padding: 6px 10px;
+        }
+
+        .purchase-box button {
+            cursor: pointer;
+        }
+
+        .result {
+            margin-top: 10px;
+            font-weight: bold;
+            color: rgb(255, 255, 255);
+        }
+    </style>
+</head>
+
+<body>
+
+<header style="background-color: rgb(43, 47, 48); text-align: center; color: white; padding: 10px; margin: 10px;">
+    <h1>Online Book Store</h1>
+    <p>Your one-stop destination for books of all genres</p>
+</header>
+
+<nav>
+    <a href="../index.html">Home</a> |
+    <a href="../categories.html">Categories</a> |
+    <a href="../gallery.html">Featured Books</a> |
+    <a href="../imagemap.html">Store Map</a> |
+    <a href="../register.html">Register</a> |
+    <a href="../deals.html">Today's Deals</a>
+</nav>
+
+<section class="book-details">
+
+    <img src="../images/img.jpg" alt="Book Image">
+
+    <div class="book-info">
+        <h2 id="title"></h2>
+        <p><strong>Author:</strong> <span id="author"></span></p>
+        <p><strong>Category:</strong> <span id="category"></span></p>
+        <p><strong>Price:</strong> ₹<span id="price"></span></p>
+        <p><strong>In Stock:</strong> <span id="stock"></span></p>
+        <p id="description"></p>
+
+        <div class="purchase-box">
+            <label>Select Quantity:</label><br>
+
+            <select id="quantity">
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+            </select><br>
+
+            <button onclick="calculateTotal()">Calculate Total</button>
+
+            <div class="result" id="totalPrice"></div>
+            <div class="result" id="finalPrice"></div>
+        </div>
+    </div>
+
+</section>
+
+<script src="../book-scripts/clean-code.js"></script>
+
+<footer>
+    <p>&copy; 2026 Online Book Store. All rights reserved.</p>
+</footer>
+
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Book Details</title>
+    <link rel="stylesheet" href="../style.css">
+
+    <style>
+        nav {
+            background-color: rgb(43, 47, 48);
+            padding: 15px;
+            margin: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            display: inline-block;
+            margin: 0 10px;
+        }
+
+        nav a:hover {
+            color: yellow;
+            text-decoration: underline;
+        }
+
+        .book-details {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 20px;
+            display: flex;
+            gap: 30px;
+            align-items: flex-start;
+        }
+
+        .book-details img {
+            width: 250px;
+            height: 350px;
+            border-radius: 6px;
+        }
+
+        .book-info {
+            flex: 1;
+        }
+
+        .book-info h2 {
+            margin-top: 0;
+        }
+
+        .purchase-box {
+            margin-top: 20px;
+            padding: 15px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            width: 260px;
+            background-color: #3b3a3a;
+        }
+
+        .purchase-box select,
+        .purchase-box button {
+            margin-top: 10px;
+            padding: 6px 10px;
+        }
+
+        .purchase-box button {
+            cursor: pointer;
+        }
+
+        .result {
+            margin-top: 10px;
+            font-weight: bold;
+            color: rgb(255, 255, 255);
+        }
+    </style>
+</head>
+
+<body>
+
+<header style="background-color: rgb(43,47,48); text-align:center; color:white; padding:10px; margin:10px;">
+    <h1>Online Book Store</h1>
+    <p>Your one-stop destination for books of all genres</p>
+</header>
+
+<nav>
+    <a href="../index.html">Home</a> |
+    <a href="../categories.html">Categories</a> |
+    <a href="../gallery.html">Featured Books</a> |
+    <a href="../imagemap.html">Store Map</a> |
+    <a href="../register.html">Register</a> |
+    <a href="../cart.html">Cart</a>
+</nav>
+
+<section class="book-details">
+
+    <img src="../images/img.jpg" alt="Book Image">
+
+    <div class="book-info">
+        <h2 id="title"></h2>
+        <p><strong>Author:</strong> <span id="author"></span></p>
+        <p><strong>Category:</strong> <span id="category"></span></p>
+        <p><strong>Price:</strong> ₹<span id="price"></span></p>
+        <p><strong>In Stock:</strong> <span id="stock"></span></p>
+        <p id="description"></p>
+
+        <div class="purchase-box">
+            <label>Select Quantity:</label><br>
+
+            <select id="quantity">
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+            </select><br>
+
+            <button onclick="calculateTotal()">Calculate Total</button>
+            <button onclick="addCurrentBookToCart()">Add to Cart</button>
+
+            <div class="result" id="totalPrice"></div>
+            <div class="result" id="finalPrice"></div>
+        </div>
+    </div>
+
+</section>
+
+<script src="../cart.js"></script>
+<script src="../book-scripts/clean-code.js"></script>
+
+<footer>
+    <p>&copy; 2026 Online Book Store</p>
+</footer>
+
+</body>
+</html>
